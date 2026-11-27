@@ -36,5 +36,6 @@ A comprehensive analysis of the dataset, graphical representations of correlatio
 
 ## Authors
 Undergraduate students, Signals and Systems department:
-* Rastko Lazarević
 * Đorđe Ristić
+* Rastko Lazarević
+
